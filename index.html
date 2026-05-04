@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scott Loetman | Skills Profile</title>
+  <style>
+    :root {
+      --ink: #172033;
+      --muted: #5d697d;
+      --line: #d8dee8;
+      --blue: #0a66c2;
+      --teal: #007f7a;
+      --gold: #b76e00;
+      --bg: #f6f8fb;
+      --paper: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+
+    main {
+      width: min(980px, calc(100% - 32px));
+      margin: 32px auto;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 18px 45px rgba(23, 32, 51, 0.08);
+    }
+
+    header {
+      padding: 48px;
+      background: #172033;
+      color: white;
+    }
+
+    header p {
+      max-width: 720px;
+      margin: 14px 0 24px;
+      color: #d8e0ec;
+      font-size: 1.08rem;
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
+
+    h1 {
+      margin-bottom: 6px;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      line-height: 1.05;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin-bottom: 18px;
+      font-size: 1.4rem;
+    }
+
+    h3 {
+      margin-bottom: 8px;
+      font-size: 1.05rem;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .profile-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 16px;
+      border-radius: 6px;
+      background: var(--blue);
+      color: white;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .content {
+      padding: 38px 48px 48px;
+    }
+
+    .intro {
+      max-width: 760px;
+      color: var(--muted);
+      font-size: 1.03rem;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin: 28px 0 36px;
+    }
+
+    .skill-card {
+      min-height: 180px;
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fbfcfe;
+    }
+
+    .skill-card p {
+      margin-bottom: 0;
+      color: var(--muted);
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 18px 0 36px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .tag-list li {
+      padding: 8px 12px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--ink);
+      background: white;
+      font-size: 0.95rem;
+    }
+
+    .highlight {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-top: 26px;
+    }
+
+    .highlight section {
+      padding-left: 18px;
+      border-left: 4px solid var(--teal);
+    }
+
+    .highlight section:last-child {
+      border-left-color: var(--gold);
+    }
+
+    footer {
+      padding: 22px 48px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      background: #fbfcfe;
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 760px) {
+      main {
+        width: 100%;
+        margin: 0;
+        border: 0;
+        border-radius: 0;
+      }
+
+      header,
+      .content,
+      footer {
+        padding: 28px 22px;
+      }
+
+      .skills-grid,
+      .highlight {
+        grid-template-columns: 1fr;
+      }
+
+      .skill-card {
+        min-height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Scott Loetman</h1>
+      <p>Skills profile focused on practical analytics, visualization, technical problem solving, and collaborative support for people and teams.</p>
+      <a class="profile-link" href="https://www.linkedin.com/in/scottloetman" target="_blank" rel="noopener">View LinkedIn Profile</a>
+    </header>
+
+    <div class="content">
+      <section aria-labelledby="summary-title">
+        <h2 id="summary-title">Professional Summary</h2>
+        <p class="intro">
+          Scott brings a hands-on, solution-oriented approach to turning information into useful decisions. His public technical activity points to experience with Spotfire visualizations, dashboard behavior, web-based analytics, and workflow questions that connect business needs with practical implementation.
+        </p>
+      </section>
+
+      <section aria-labelledby="skills-title">
+        <h2 id="skills-title">Core Skills</h2>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3>Data Visualization</h3>
+            <p>Building and refining dashboards that make data easier to explore, compare, and act on.</p>
+          </article>
+
+          <article class="skill-card">
+            <h3>Spotfire Analytics</h3>
+            <p>Working with Spotfire table visualizations, consumer-facing web views, and user-driven dashboard behavior.</p>
+          </article>
+
+          <article class="skill-card">
+            <h3>Workflow Customization</h3>
+            <p>Exploring scripting and configuration options that adapt tools to real user requests and operational needs.</p>
+          </article>
+
+          <article class="skill-card">
+            <h3>Problem Solving</h3>
+            <p>Breaking down practical technical questions, finding workable options, and moving from issue to answer.</p>
+          </article>
+
+          <article class="skill-card">
+            <h3>Communication</h3>
+            <p>Asking clear questions, sharing context, and collaborating with technical communities to get things done.</p>
+          </article>
+
+          <article class="skill-card">
+            <h3>Community Mindset</h3>
+            <p>Showing up for causes and teams, with a grounded focus on helping people and supporting meaningful work.</p>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="tools-title">
+        <h2 id="tools-title">Tools and Strengths</h2>
+        <ul class="tag-list">
+          <li>Spotfire</li>
+          <li>Dashboard Design</li>
+          <li>Data Analysis</li>
+          <li>Web Analytics Views</li>
+          <li>IronPython Concepts</li>
+          <li>Business Requirements</li>
+          <li>User Support</li>
+          <li>Process Improvement</li>
+          <li>Technical Research</li>
+        </ul>
+      </section>
+
+      <div class="highlight">
+        <section>
+          <h2>Technical Focus</h2>
+          <p>
+            Scott's work style comes through as practical and curious: understand the user's request, investigate the platform's capabilities, and find a clean way to make the tool more useful.
+          </p>
+        </section>
+
+        <section>
+          <h2>Working Style</h2>
+          <p>
+            He combines analytical thinking with a collaborative tone, making him well suited for roles that sit between data, tools, operations, and the people who rely on them.
+          </p>
+        </section>
+      </div>
+    </div>
+
+    <footer>
+      Source note: this page links to Scott's LinkedIn profile and uses publicly visible references to summarize a concise skills profile.
+    </footer>
+  </main>
+</body>
+</html>
